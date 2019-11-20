@@ -1,0 +1,2 @@
+# Welcome to the Encryptor wiki!
+This is a wiki about a small project I started early on and am currently working with others to improve and advance more. Currently there aren't any pages at the moment, but if there are things that you feel people should know, please ask to add the page for me.
